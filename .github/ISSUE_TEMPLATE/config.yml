@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Hesabımla ilgili bir sorun
+    url: https://wold.cloud/iletisim
+    about: Giriş, davet ve kullanım hakkı için bize yaz.
+  - name: Güvenlik açığı
+    url: https://github.com/umuterdn/wold/security/policy
+    about: Açıkları issue olarak yazma, e-postayla bildir.

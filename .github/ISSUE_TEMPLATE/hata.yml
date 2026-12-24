@@ -1,0 +1,27 @@
+name: Hata
+description: Bir şey çalışmıyor
+labels: [hata]
+body:
+  - type: markdown
+    attributes:
+      value: "**API anahtarını, parolanı ve özel bilgilerini yazma.** Burayı herkes görür."
+  - type: textarea
+    id: what
+    attributes:
+      label: Ne oldu?
+      description: Ne yaptın, ne bekliyordun, ne gördün? Hata mesajını da ekle.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Nerede oldu?
+      description: Kullandığın araç, işletim sistemi ve `wold --version` çıktısı
+      placeholder: Claude Code, Windows 11, wold 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: request
+    attributes:
+      label: İstek numarası
+      description: API kullanıyorsan yanıttaki `x-request-id` başlığı
