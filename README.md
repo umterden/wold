@@ -92,13 +92,13 @@ Güncel modeller ve fiyatlar [sitede](https://wold.cloud/modeller). Aynı listey
 
 Aynı modelin birkaç hâli olabilir, adının sonundan anlaşılır:
 
-| Adı | Kim çalıştırıyor | Mesajını saklar mı? |
-|---|---|---|
-| `glm-5.3` | Seçtiğimiz bir firma | Bir süre saklayabilir |
-| `glm-5.3-zdr` | Saklamadığını bildiren bir firma | Hayır, kendi bildirimine göre |
-| `glm-5.3-flex` | Açık bir pazardaki en ucuz satıcı | Satıcı görebilir ve saklayabilir |
+| Türü | Örnek ad | Kim çalıştırıyor | Mesajını saklar mı? |
+|---|---|---|---|
+| Standart | `glm-5.3` | Seçtiğimiz bir firma | Bir süre saklayabilir |
+| Saklamayan | `glm-5.3-zdr` | Saklamadığını bildiren bir firma | Hayır, kendi bildirimine göre |
+| Ekonomik | `glm-5.3-flex` | Açık bir pazardaki en ucuz satıcı | Satıcı görebilir ve saklayabilir |
 
-Flex modeller, normali de olanlarda onun yarı fiyatınadır. Modelin istediği her komut ve dosya yazma işi sana ulaşmadan denetlenir, ama denetim [her şeyi yakalayamaz](https://wold.cloud/rehber#flex). Gizli işlerde `-zdr` kullan.
+Ekonomik modeller, standart hâli de olanlarda onun yarı fiyatınadır. Modelin istediği her komut ve dosya yazma işi sana ulaşmadan denetlenir, ama denetim [her şeyi yakalayamaz](https://wold.cloud/rehber#flex). Gizli işlerde `-zdr` kullan.
 
 ## Mesajların
 
