@@ -5,12 +5,13 @@
   <a href="https://wold.cloud/rehber">Rehber</a> ·
   <a href="https://wold.cloud/modeller">Modeller ve fiyatlar</a> ·
   <a href="ornekler">Örnekler</a> ·
-  <a href="https://github.com/umuterdn/wold/milestones">Yol haritası</a>
+  <a href="https://github.com/umterden/wold-cli">wold komutu</a> ·
+  <a href="https://github.com/umterden/wold/milestones">Yol haritası</a>
 </p>
 
 Wold, farklı üreticilerin yapay zeka modellerini tek hesap ve tek anahtarla, Türkçe kullanmanı sağlar. Claude Code, Codex ve OpenCode gibi kod araçlarına bağlanır, kendi kodunda da OpenAI ve Anthropic kütüphaneleriyle çalışır.
 
-> **Beta ücretsiz ve davetli.** Davetler henüz başlamadı, [bekleme listesi](https://wold.cloud) açık.
+> **Beta ücretsiz ve davetli.** [Siteden](https://wold.cloud) davet isteyebilirsin.
 
 <p align="center"><img src=".github/assets/terminal.svg" alt="wold claude Claude Code'u açar, kapanınca oturumun fişini yazar. wold sor terminalden soru sorar." width="560"></p>
 
@@ -30,7 +31,7 @@ macOS ve Linux'ta:
 curl -fsSL https://wold.cloud/kur.sh | sh
 ```
 
-Kurulum anahtarını sorar ve modelini seçtirir. Sonra projenin klasöründe `wold claude` yaz.
+Kurulum anahtarını sorar ve modelini seçtirir. Sonra projenin klasöründe `wold claude` yaz. Komutun kaynak kodu açık: [wold-cli](https://github.com/umterden/wold-cli)
 
 ## Kod aracını bağla
 
@@ -87,18 +88,39 @@ print(answer.choices[0].message.content)
 
 Güncel modeller ve fiyatlar [sitede](https://wold.cloud/modeller). Aynı listeyi anahtarsız da alabilirsin: `curl https://api.wold.cloud/v1/models`
 
+## Modeller
+
+Aynı modelin birkaç hâli olabilir, adının sonundan anlaşılır:
+
+| Adı | Kim çalıştırıyor | Mesajını saklar mı? |
+|---|---|---|
+| `glm-5.3` | Seçtiğimiz bir firma | Bir süre saklayabilir |
+| `glm-5.3-zdr` | Saklamadığını bildiren bir firma | Hayır, kendi bildirimine göre |
+| `glm-5.3-flex` | Açık bir pazardaki en ucuz satıcı | Satıcı görebilir ve saklayabilir |
+
+Flex modeller, normali de olanlarda onun yarı fiyatınadır. Modelin istediği her komut ve dosya yazma işi sana ulaşmadan denetlenir, ama denetim [her şeyi yakalayamaz](https://wold.cloud/rehber#flex). Gizli işlerde `-zdr` kullan.
+
 ## Mesajların
 
 - **Wold mesajlarını saklamaz.** Yalnız model, zaman, uzunluk ve tutar kaydedilir.
 - **Wold Koruma**, tanıdığı anahtar, parola ve kişisel numaraları mesaj sağlayıcıya gitmeden gizler, yanıtta geri koyar. Her şeyi yakalayamaz.
-- Ayrıntılar [gizlilik metninde](https://wold.cloud/gizlilik).
+- **Modeli çalıştıran firma mesajını görür.** Ayrıntılar [gizlilik metninde](https://wold.cloud/gizlilik).
+- Hesabını iki adımlı girişle koruyabilirsin. Neyi nasıl koruduğumuz [güvenlik sayfasında](https://wold.cloud/guvenlik).
+
+## Denedik, yazdık
+
+- [13 kod aracını tek anahtarla denedik](https://wold.cloud/kod-araclari)
+- [Kod ajanı zararlı komut çalıştırır mı? 189 işle denedik](https://wold.cloud/kod-ajani-guvenligi)
+- [Yapay zekaya parola yapıştırırsan ne olur? 44 bilgiyle ölçtük](https://wold.cloud/yapay-zekaya-gizli-bilgi)
+- [Claude Code ne kadar tutar? 18 denemeyle ölçtük](https://wold.cloud/claude-code-maliyeti)
+- [Token nedir, Türkçe metin kaç token eder?](https://wold.cloud/token-nedir)
 
 ## Sorun mu var?
 
-- Hata ve öneri için [issue aç](https://github.com/umuterdn/wold/issues/new/choose). API anahtarını veya özel bir bilgini yazma, issue'ları herkes görür.
+- API, model ve öneriler için [issue aç](https://github.com/umterden/wold/issues/new/choose), `wold` komutundaki hatalar için [wold-cli'de aç](https://github.com/umterden/wold-cli/issues/new/choose). API anahtarını veya özel bir bilgini yazma, issue'ları herkes görür.
 - Hesabınla ilgiliyse [destek@wold.cloud](mailto:destek@wold.cloud)
 - Güvenlik açığı bulduysan [böyle bildir](SECURITY.md)
 
-Bu depoda belgeler ve örnekler var. Wold'un kendi kodu kapalıdır. Örnekleri [MIT lisansıyla](LICENSE) istediğin gibi kullanabilirsin.
+Bu depoda belgeler ve örnekler var. `wold` komutunun kodu [açık](https://github.com/umterden/wold-cli), sunucu kodu kapalıdır. Örnekleri [MIT lisansıyla](LICENSE) istediğin gibi kullanabilirsin.
 
 <sub>**In English:** Wold gives you AI models from different makers through one account and one OpenAI and Anthropic compatible API, with a Turkish interface. It is in a free, invite-only beta.</sub>

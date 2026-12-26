@@ -8,4 +8,4 @@ Bulduğun açığı issue olarak açma, [security@wold.cloud](mailto:security@wo
 - Adım adım nasıl görüldüğü
 - Varsa istek numarası (`x-request-id` başlığı)
 
-Denerken yalnız kendi hesabını kullan. Başkalarının verisine erişmeye çalışma ve servisi yavaşlatacak kadar istek gönderme.
+Kuralların tamamı [güvenlik sayfasında](https://wold.cloud/guvenlik). Denerken yalnız kendi hesabını kullan. Başkalarının verisine erişmeye çalışma ve servisi yavaşlatacak kadar istek gönderme.

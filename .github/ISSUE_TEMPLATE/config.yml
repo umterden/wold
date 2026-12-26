@@ -3,6 +3,9 @@ contact_links:
   - name: Hesabımla ilgili bir sorun
     url: https://wold.cloud/iletisim
     about: Giriş, davet ve kullanım hakkı için bize yaz.
+  - name: wold komutunda hata
+    url: https://github.com/umterden/wold-cli/issues/new/choose
+    about: Komut ya da açtığı kod aracı çalışmıyorsa oraya yaz.
   - name: Güvenlik açığı
-    url: https://github.com/umuterdn/wold/security/policy
+    url: https://github.com/umterden/wold/security/policy
     about: Açıkları issue olarak yazma, e-postayla bildir.
