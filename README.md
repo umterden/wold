@@ -11,7 +11,7 @@
 
 Wold, farklı üreticilerin yapay zeka modellerini tek hesap ve tek anahtarla, Türkçe kullanmanı sağlar. Claude Code, Codex ve OpenCode gibi kod araçlarına bağlanır, kendi kodunda da OpenAI ve Anthropic kütüphaneleriyle çalışır.
 
-> **Beta ücretsiz ve davetli.** [Siteden](https://wold.cloud) davet isteyebilirsin.
+> **Beta ücretsiz.** [Hesap aç](https://console.wold.cloud/kayit), kart istemiyoruz.
 
 <p align="center"><img src=".github/assets/terminal.svg" alt="wold claude Claude Code'u açar, kapanınca oturumun fişini yazar. wold sor terminalden soru sorar." width="560"></p>
 
@@ -123,4 +123,4 @@ Ekonomik modeller, standart hâli de olanlarda onun yarı fiyatınadır. Modelin
 
 Bu depoda belgeler ve örnekler var. `wold` komutunun kodu [açık](https://github.com/umterden/wold-cli), sunucu kodu kapalıdır. Örnekleri [MIT lisansıyla](LICENSE) istediğin gibi kullanabilirsin.
 
-<sub>**In English:** Wold gives you AI models from different makers through one account and one OpenAI and Anthropic compatible API, with a Turkish interface. It is in a free, invite-only beta.</sub>
+<sub>**In English:** Wold gives you AI models from different makers through one account and one OpenAI and Anthropic compatible API, with a Turkish interface. It is in a free, open beta.</sub>
