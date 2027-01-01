@@ -98,7 +98,7 @@ Aynı modelin birkaç hâli olabilir, adının sonundan anlaşılır:
 | Saklamayan | `glm-5.3-zdr` | Saklamadığını bildiren bir firma | Hayır, kendi bildirimine göre |
 | Ekonomik | `glm-5.3-flex` | Açık bir pazardaki en ucuz satıcı | Satıcı görebilir ve saklayabilir |
 
-Ekonomik modeller, standart hâli de olanlarda onun yarı fiyatınadır. Modelin istediği her komut ve dosya yazma işi sana ulaşmadan denetlenir, ama denetim [her şeyi yakalayamaz](https://wold.cloud/rehber#flex). Gizli işlerde `-zdr` kullan.
+Ekonomik modellerin fiyatı ayrıca değişir, ama standart hâlinin fiyatını hiç geçmez. Modelin istediği her komut ve dosya yazma işi sana ulaşmadan denetlenir, ama denetim [her şeyi yakalayamaz](https://wold.cloud/rehber#flex). Gizli işlerde `-zdr` kullan.
 
 ## Mesajların
 
