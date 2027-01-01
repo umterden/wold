@@ -45,7 +45,7 @@ Kurulum anahtarını sorar ve modelini seçtirir. Sonra projenin klasöründe `w
 | Goose, Vibe, Aider | `wold goose`, `wold vibe`, `wold aider` |
 | Listede olmayan bir program | `wold calistir <komut>` |
 
-Aracın kendisi bilgisayarında kurulu olmalı. Kendi ayarlarına dokunulmaz: yalnız `claude` yazarsan eskisi gibi açılır.
+Aracın kendisi bilgisayarında kurulu olmalı. `wold opencode` Wold'u OpenCode'un ayarına kalıcı ekler. Claude Code ve Codex'te önce sorar, hayır dersen yalnız `claude` eskisi gibi açılır.
 
 <details>
 <summary><b>Diğer komutlar</b></summary>
